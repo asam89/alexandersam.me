@@ -21,7 +21,7 @@ export default {
   },
   social: {
     github: 'asam89',
-    linkedin: 'alexander-s-306575278',
+    linkedin: 'alex-sam-823068191',
     facebook: '',
     twitter: 'ignytechnology',
     instagram: '',
@@ -59,7 +59,7 @@ export default {
   },
   // Cross-linking between this blog, the Ignyte Consulting blog and LinkedIn.
   crossPost: {
-    linkedinProfile: 'https://www.linkedin.com/in/alexander-s-306575278',
+    linkedinProfile: 'https://www.linkedin.com/in/alex-sam-823068191/',
     // Ignyte's LinkedIn company page, e.g. 'https://www.linkedin.com/company/<slug>' ('' hides it)
     linkedinCompany: '',
     // Other blogs to show on /blog. `feed` (RSS/Atom) is optional: when it is empty,
@@ -67,6 +67,17 @@ export default {
     externalBlogs: [
       { id: 'ignyte', name: 'Ignyte Consulting', url: 'https://www.ignyteconsulting.com/blog.php', feed: '' },
     ],
+  },
+  // Ventures shown under the photo on the homepage. Drop a logo at `src` to replace the
+  // name tile (square PNG/SVG works best); until the file exists the name is shown instead.
+  founded: {
+    enabled: true,
+    meta: [
+      { name: 'Ignyte Consulting', src: '/images/ignyte-logo.png', url: 'https://www.ignyteconsulting.com' },
+      { name: 'FaezSports League', src: '/images/projects/faezsports.png', url: 'https://league.faezsports.com' },
+      { name: 'Riaya', src: '/images/founded/riaya-logo.png', url: 'https://riaya.ca' },
+      { name: 'Empower', src: '/images/founded/empower-logo.png', url: 'https://github.com/asam89/empower' },
+    ]
   },
   recommendations: {
     enabled: false,
@@ -92,11 +103,11 @@ export default {
         signOut: 'sign out'
       },
       hero: {
-        iBlogTech: 'cloud · infrastructure · devops',
+        iBlogTech: 'ai · cloud · automation',
         haveALook: 'view projects',
-        friendlyNeighborhood: 'technical project manager &',
-        description: 'builder & dreamer. pmp-certified technical project manager building modern cloud solutions, AI-powered automation, and community impact. founder of ignyte consulting & faezsports.',
-        words: ['cloud architect', 'devops lead', 'ai builder', 'pm operator', 'msp founder'],
+        friendlyNeighborhood: 'ai engineer &',
+        description: 'builder & dreamer. ai engineer building AI-powered automation, agents, and modern cloud solutions, backed by pmp-certified delivery. founder of ignyte consulting & faezsports.',
+        words: ['agent builder', 'cloud architect', 'devops lead', 'pm operator', 'msp founder'],
       },
       githubCalendar: {
         header: 'contributions',
